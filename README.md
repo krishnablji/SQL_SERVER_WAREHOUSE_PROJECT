@@ -131,9 +131,9 @@ The analytical model follows a star-schema design:
                     └────────┬────────┘
                              │
                              │
-┌─────────────────┐          ▼          ┌─────────────────┐
-│   dim_products  │──────► fact_sales ◄─│    dim_dates    │
-└─────────────────┘                     └─────────────────┘
+┌─────────────────┐          ▼          
+│   dim_products  │──────► fact_sales 
+└─────────────────┘                    
 ```
 
 This structure simplifies analytical queries and improves readability and performance for reporting workloads.
@@ -243,32 +243,6 @@ sql-server-data-warehouse/
 
 ---
 
-## 🚀 ETL Workflow
-
-The complete ETL process follows these steps:
-
-### 1. Extract
-
-Raw data is collected from CRM and ERP source files.
-
-### 2. Load
-
-The raw data is loaded into the Bronze layer.
-
-### 3. Transform
-
-The Silver layer performs cleaning, standardization, validation, and transformation.
-
-### 4. Model
-
-Cleaned data is transformed into fact and dimension tables in the Gold layer.
-
-### 5. Analyze
-
-SQL queries and views are used to generate business insights from the Gold layer.
-
----
-
 ## 🎯 Project Objectives
 
 The main objectives of this project are to:
@@ -284,19 +258,3 @@ The main objectives of this project are to:
 
 ---
 
-## 📈 Skills Demonstrated
-
-This project demonstrates practical experience with:
-
-* SQL development
-* Advanced T-SQL
-* Data cleaning
-* Data transformation
-* ETL pipeline development
-* Data quality validation
-* Dimensional modeling
-* Fact and dimension tables
-* Star-schema design
-* Analytical SQL
-* Database design
-* Git and GitHub
